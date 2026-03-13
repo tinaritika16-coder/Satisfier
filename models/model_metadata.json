@@ -1,0 +1,22 @@
+{
+    "best_model": "Logistic Regression",
+    "accuracy": 0.93,
+    "rmse": 0.2646,
+    "trained_at": "2026-03-13 15:31:17",
+    "training_samples": 400,
+    "test_samples": 100,
+    "all_results": {
+        "Logistic Regression": {
+            "accuracy": 0.93,
+            "rmse": 0.2646
+        },
+        "Random Forest": {
+            "accuracy": 0.91,
+            "rmse": 0.3
+        },
+        "Gradient Boosting": {
+            "accuracy": 0.92,
+            "rmse": 0.2828
+        }
+    }
+}
