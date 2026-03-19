@@ -160,7 +160,7 @@ venv/
 
 ## 👤 Author
 
-- **Name:** [Your Name]  
-- **Registration Number:** [Your Reg Number]  
-- **Course:** [Course Name]  
+- **Name:** Rethika Nadar
+- **Registration Number:** 2024SEPVUGP0031
+- **Course:** Hackathon 3
 - **GitHub:** [https://github.com/your-username/mess-iq](https://github.com/your-username/mess-iq)
